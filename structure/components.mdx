@@ -1,7 +1,7 @@
 ---
 title: "Svelte Component Reference for Mi Portfolio"
 sidebarTitle: "Components"
-description: "Reference for every Svelte component in Mi Portfolio: props, responsibilities, dependencies, and how they compose into the full-page layout."
+description: "Reference for every Svelte component in Mi Portfolio: props, responsibilities, dependencies, and how they fit into the page layout."
 ---
 
 Mi Portfolio's UI is built from seven Svelte components located in `src/lib/components/`. Together they assemble the complete single-page experience: a sticky navigation bar, a hero section with social links, an about section with a skills grid, a projects grid, a contact form, and a footer. This page documents each component's responsibilities, props, and key behaviors.
@@ -60,7 +60,7 @@ Renders a horizontal row of three icon links. Each link has an inline SVG icon a
 |---|---|---|
 | GitHub | `https://github.com/lgomegarc` | Opens in new tab |
 | LinkedIn | `https://www.linkedin.com/in/leila-begoña-gómez-garcía-27961425b` | Opens in new tab |
-| Descargar CV | `/CV Leila.pdf` | Downloads the CV PDF from `static/` |
+| Descargar CV | `/CV Leila.pdf` | Opens in new tab (browser handles PDF download from `static/`) |
 
 Each icon is an inline SVG string rendered via Svelte's `{@html ...}` directive, with a `w-12 h-12` size class injected at render time. The tooltip appears on `group-hover` — it is absolutely positioned above the icon and fades in with `transition-opacity duration-300`.
 
@@ -166,7 +166,7 @@ const allProjects = [
   },
   {
     title: 'Soporte E-commerce',
-    description: 'Soporte a aplicaciones y páginas web del grupo Inditex.',
+    description: 'Soporte a aplicaciones y páginas web del grupo Inditex',
     image: '/Jira.png',
     link: '#',
     github: '',
@@ -247,4 +247,4 @@ async function handleSubmit(event) {
 }
 ```
 
-Both panels animate in from opposite sides using Svelte's `fly` transition (`x: -50` for the left panel, `x: 50` for the right panel, `duration: 700`).
+Both panels animate in from opposite sides using Svelte's `fly` transition (`x: -50` for the left panel, `x: 50` with `delay: 200` for the right panel, both with `duration: 700`).
