@@ -1,20 +1,51 @@
 ---
-title: "Introduction"
-description: "Welcome to your project"
+title: "Mi Portfolio — Leila: SvelteKit Developer Portfolio"
+sidebarTitle: "Home"
+description: "Documentation for Leila's personal developer portfolio — a SvelteKit + Tailwind CSS site showcasing backend projects, skills, and a live contact form."
 ---
 
-Write a short description of your product here. What it does, who it's for, and what they can accomplish with it.
+Mi Portfolio is a personal developer portfolio site built with **SvelteKit**, **TypeScript**, and **Tailwind CSS**, deployed to Vercel. It features animated sections, a live contact form powered by EmailJS, and a responsive layout showcasing backend development projects and skills.
 
-<Tip>
-  Ready to make this your own? Start by editing this page. Update your `docs.json` file to customize your site. Then fill out the [Quickstart](/quickstart) page.
-</Tip>
+<CardGroup cols={2}>
+  <Card title="Introduction" icon="house" href="/introduction">
+    Learn what this portfolio is, how it's structured, and what technologies power it.
+  </Card>
+  <Card title="Getting Started" icon="rocket" href="/getting-started">
+    Clone the repo, install dependencies, and run the dev server in minutes.
+  </Card>
+  <Card title="Project Structure" icon="folder-tree" href="/structure/architecture">
+    Understand the SvelteKit file-based routing, lib layout, and static assets.
+  </Card>
+  <Card title="Components" icon="puzzle-piece" href="/structure/components">
+    Explore every Svelte component — props, behavior, and how they fit together.
+  </Card>
+  <Card title="Features" icon="sparkles" href="/features/hero-section">
+    Dive into each portfolio section: Hero, About, Projects, and Contact.
+  </Card>
+  <Card title="Deployment" icon="cloud" href="/deployment/vercel">
+    Deploy to Vercel using the built-in adapter with zero configuration.
+  </Card>
+</CardGroup>
 
-<Card title="Quickstart" icon="rocket" href="/quickstart">
-  This card links to the quickstart page in your project.
-</Card>
-<Card title="Components" icon="puzzle-piece" href="https://mintlify.com/docs/components">
-  Add cards, callouts, steps, tabs, and more to design and structure your pages.
-</Card>
-<Card title="Settings" icon="gear" href="https://mintlify.com/docs/organize/settings">
-  Set your site name, branding, and navigation in the `docs.json` file.
-</Card>
+## What's Inside
+
+This portfolio is a single-page application organized into four main sections:
+
+<Steps>
+  <Step title="Hero Section">
+    Animated entrance with Svelte `fly`, `fade`, and `blur` transitions. Introduces Leila and links to the About and Projects sections.
+  </Step>
+  <Step title="About Section">
+    Profile card with bio and an interactive skills grid displaying Java, Spring Boot, SvelteKit, TypeScript, and more — all rendered with Iconify icons.
+  </Step>
+  <Step title="Projects Section">
+    A responsive card grid showcasing real projects — each card has tags, a description, a live site link, and a GitHub link.
+  </Step>
+  <Step title="Contact Section">
+    A live contact form using EmailJS (no backend required) alongside direct contact info and social links.
+  </Step>
+</Steps>
+
+<Note>
+  The portfolio is written in Spanish (UI text) but the codebase comments and configuration are in English/Spanish. All documentation here is in English for developer reference.
+</Note>

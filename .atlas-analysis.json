@@ -1,0 +1,51 @@
+{
+  "projectType": "frontend",
+  "projectName": "Mi Portfolio — Leila",
+  "projectDescription": "A personal developer portfolio built with SvelteKit and Tailwind CSS, showcasing Leila's backend development skills, projects, and contact information.",
+  "theme": "willow",
+  "primaryColor": "#22d3ee",
+  "lightColor": "#a5f3fc",
+  "darkColor": "#0e7490",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Overview",
+        "pages": ["introduction", "getting-started"]
+      },
+      {
+        "group": "Project Structure",
+        "pages": ["structure/architecture", "structure/components"]
+      },
+      {
+        "group": "Features",
+        "pages": ["features/hero-section", "features/about-section", "features/projects-section", "features/contact-section"]
+      },
+      {
+        "group": "Configuration & Deployment",
+        "pages": ["deployment/configuration", "deployment/vercel"]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Animated hero section with Svelte fly/fade/blur transitions",
+    "About section with profile card and interactive skills grid (Iconify icons)",
+    "Projects section with filterable ProjectCard components supporting live site and GitHub links",
+    "Contact form powered by EmailJS with real-time submission feedback",
+    "Responsive sticky navbar with mobile hamburger menu and smooth scroll",
+    "Animated dark grid background (CSS keyframe + Tailwind)",
+    "Vercel deployment via @sveltejs/adapter-vercel",
+    "Social links panel with GitHub, LinkedIn, and CV PDF download"
+  ],
+  "publicApiSurface": [
+    "ProjectCard props: title, description, image, link, github, tags[], disableLink, disableGithub",
+    "ContactSection: handleSubmit(event) — sends form data via emailjs.send()",
+    "SocialLinks: renders GitHub, LinkedIn, and CV download links",
+    "Navbar links: #home, #about, #projects, #contact",
+    "npm run dev — start local dev server",
+    "npm run build — production build",
+    "npm run preview — preview production build",
+    "npm run check — TypeScript/Svelte type checking",
+    "npm run lint — Prettier + ESLint checks",
+    "npm run format — auto-format with Prettier"
+  ]
+}
